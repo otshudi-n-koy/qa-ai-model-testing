@@ -1,0 +1,8 @@
+services:
+  qa-tests:
+    build: .
+    volumes:
+      - ./reports:/app/reports
+    environment:
+      - PYTHONPATH=/app
+    command: sh -c "pytest tests/ -v --html=reports/pytest_report.html --self-contained-html && python reports/generate_report.py"

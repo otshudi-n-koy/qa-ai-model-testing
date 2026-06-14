@@ -1,0 +1,7 @@
+model/categorizer_model.pkl
+reports/pytest_report.html
+reports/quality_report.html
+reports/metrics.json
+__pycache__/
+*.pyc
+.pytest_cache/
