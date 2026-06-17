@@ -126,9 +126,9 @@ Accuracy reproductible grâce au `random_state=42`.
 
 ## 🔗 Projets liés
 
-- [qa-mcp-playwright](https://github.com/nkoyotshudi/qa-mcp-playwright)
-- [qa-genai-toolkit](https://github.com/nkoyotshudi/qa-genai-toolkit)
-- [rfe-api-test-demo](https://github.com/nkoyotshudi/rfe-api-test-demo)
+- [qa-mcp-playwright](https://github.com/otshudi-n-koy/qa-mcp-playwright)
+- [qa-genai-toolkit](https://github.com/otshudi-n-koy/qa-genai-toolkit)
+- [rfe-api-test-demo](https://github.com/otshudi-n-koy/rfe-api-test-demo)
 
 ---
 
